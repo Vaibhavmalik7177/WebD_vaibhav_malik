@@ -25,7 +25,7 @@ Welcome to my Web Development repository! This repository serves as a centralize
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
+   git clone https://github.com/Vaibhavmalik7177/WebD_vaibhav_malik.git
    ```
 
 2. Navigate to the desired folder (`Assignments/`, `Lab-Work/`, or `Assessments/`).
